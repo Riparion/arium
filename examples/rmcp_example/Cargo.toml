@@ -12,7 +12,7 @@ path = "src/main.rs"
 [dependencies]
 # MCP runtime. `transport-streamable-http-server` is the network transport the
 # OAuth/bearer-at-the-boundary model applies to (stdio servers don't need it).
-rmcp = { version = "1.7", features = [
+rmcp = { version = "2.2", features = [
   "server",
   "macros",
   "transport-streamable-http-server",

@@ -108,7 +108,7 @@ sqlx = { version = "0.9.0", default-features = false, features = [
     "migrate",
 ] }
 async-trait = "0.1.88"
-serial_test = "3"
+serial_test = "4"
 regex = "1"
 tempfile = "3"
 totp-rs = { version = "5", features = ["gen_secret"] }

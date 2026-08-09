@@ -96,7 +96,7 @@ lettre = { version = "0.11", default-features = false, features = [
     "hostname",
 ], optional = true }
 tower_governor = { version = "0.8", default-features = false, features = ["axum"], optional = true }
-totp-rs = { version = "5", features = ["qr", "gen_secret"], optional = true }
+totp-rs = { version = "6", features = ["qr", "gen_secret"], optional = true }
 sha2 = { version = "0.11", optional = true }
 
 [dev-dependencies]
@@ -108,10 +108,10 @@ sqlx = { version = "0.9.0", default-features = false, features = [
     "migrate",
 ] }
 async-trait = "0.1.88"
-serial_test = "3"
+serial_test = "4"
 regex = "1"
 tempfile = "3"
-totp-rs = { version = "5", features = ["gen_secret"] }
+totp-rs = { version = "6", features = ["gen_secret"] }
 argon2 = "0.5"
 anyhow = "1"
 wiremock = "0.6"

@@ -76,9 +76,9 @@ sqlx = { version = "0.9.0", default-features = false, features = [
     "tls-native-tls",
     "runtime-tokio",
 ] }
-axum_session = "0.20.1"
-axum_session_auth = "0.20.0"
-axum_session_sqlx = { version = "0.10.0", default-features = false }
+axum_session = "0.21.0"
+axum_session_auth = "0.21.0"
+axum_session_sqlx = { version = "0.11.0", default-features = false }
 argon2 = "0.5"
 
 # Per-capability optional deps.
